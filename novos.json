@@ -1,8 +1,143 @@
 [
   {
-    "appid": 1948280,
-    "name": "Stacklands",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948280/header.jpg?t=1769357052"
+    "appid": 4078430,
+    "name": "STAR WARS: Galactic Racer™",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1797866947"
+  },
+  {
+    "appid": 571260,
+    "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571260/header.jpg?t=1727160512"
+  },
+  {
+    "appid": 1310970,
+    "name": "RussianPunk 2007",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1310970/e3f68da7aa6cc7d9aea41c877a7bf3cf08f62741/header.jpg?t=1793338265"
+  },
+  {
+    "appid": 292730,
+    "name": "Call of Duty®: Infinite Warfare",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292730/header.jpg?t=1755558170"
+  },
+  {
+    "appid": 3472040,
+    "name": "NBA 2K26",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472040/f7e126add75c3b09779b44cd349be93d31b0a80b/header.jpg?t=1797464813"
+  },
+  {
+    "appid": 4249110,
+    "name": "Resident Evil 2 (1998)",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4249110/db95a4fbb11b56b6dc065dc0d6c662dab47498e5/header.jpg?t=1775090214"
+  },
+  {
+    "appid": 393080,
+    "name": "Call of Duty®: Modern Warfare® Remastered (2017)",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/header.jpg?t=1780963789"
+  },
+  {
+    "appid": 47780,
+    "name": "Dead Space™ 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47780/header.jpg?t=1782255426"
+  },
+  {
+    "appid": 1510440,
+    "name": "Honeycomb: The World Beyond",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510440/6f377fa8333ebcdc4774f4855f96241019ebacf6/header.jpg?t=1797533312"
+  },
+  {
+    "appid": 1122340,
+    "name": "Chef Life: A Restaurant Simulator",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1122340/header.jpg?t=1764149285"
+  },
+  {
+    "appid": 1061910,
+    "name": "Metal: Hellsinger",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061910/header.jpg?t=1788334430"
+  },
+  {
+    "appid": 3949040,
+    "name": "RV There Yet?",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/cae24b4ed7f4531be51f0d63f785b7d253f92dc3/header.jpg?t=1789134289"
+  },
+  {
+    "appid": 2406770,
+    "name": "Bodycam",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809"
+  },
+  {
+    "appid": 3495730,
+    "name": "Lucid Blocks",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3495730/804b73d08f2aa2e0aadbc8cf193ccf3ba1dd35e7/header.jpg?t=1788791480"
+  },
+  {
+    "appid": 2926900,
+    "name": "MAVRIX by Matt Jones",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2926900/ec3b14d945a8fa37364c55b90eecd7eb4d0ef721/header.jpg?t=1795283044"
+  },
+  {
+    "appid": 235600,
+    "name": "Tom Clancy’s Splinter Cell Blacklist",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/235600/header.jpg?t=1764775433"
+  },
+  {
+    "appid": 2353060,
+    "name": "Invincible VS",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353060/8cd8eff0576c0503650c611cd0ef76faf905d13d/header.jpg?t=1794854337"
+  },
+  {
+    "appid": 647830,
+    "name": "LEGO® Marvel Super Heroes 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647830/header.jpg?t=1780599093"
+  },
+  {
+    "appid": 3914860,
+    "name": "Moss: The Forgotten Relic ",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3914860/0559b495ccbdcca5ff81fdd0b3e06db05c3c3a8e/header.jpg?t=1788539047"
+  },
+  {
+    "appid": 2488290,
+    "name": "RUSHING BEAT X: Return Of Brawl Brothers",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2488290/header.jpg?t=1788973474"
+  },
+  {
+    "appid": 3214610,
+    "name": "Cinderia",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3214610/fa3f3ed3d74bc05798082d54eb03e35cfbb05173/header.jpg?t=1798047939"
+  },
+  {
+    "appid": 601050,
+    "name": "Attack on Titan 2 - A.O.T.2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601050/header.jpg?t=1792378841"
+  },
+  {
+    "appid": 3812600,
+    "name": "ReStory: Chill Electronics Repairs",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/458d7e37b6b8b644098bfe758b1f4eb9183cb4db/header_alt_assets_7.jpg?t=1798045202"
+  },
+  {
+    "appid": 2050650,
+    "name": "Resident Evil 4",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922"
+  },
+  {
+    "appid": 2001760,
+    "name": "Beast of Reincarnation",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001760/d068139fe039e26a6a9d9f57ac5d89785b984d33/header.jpg?t=1796856889"
+  },
+  {
+    "appid": 621060,
+    "name": "PC Building Simulator",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/header.jpg?t=1653555111"
+  },
+  {
+    "appid": 2235020,
+    "name": "Contra: Operation Galuga",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235020/header.jpg?t=1747196458"
+  },
+  {
+    "appid": 424840,
+    "name": "Little Nightmares",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/facf9a7a675c6d7f210d96d6b111caffe0386cd5/header.jpg?t=1773135169"
   },
   {
     "appid": 249230,
@@ -10,143 +145,8 @@
     "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249230/header.jpg?t=1601972818"
   },
   {
-    "appid": 1817070,
-    "name": "Marvel’s Spider-Man Remastered",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689"
-  },
-  {
-    "appid": 829110,
-    "name": "LEGO® DC Super-Villains",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/829110/header.jpg?t=1793897679"
-  },
-  {
-    "appid": 3922100,
-    "name": "Forest Doesn’t Care",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3922100/dafd6a74300b20d3e261cf852ef8470b17355498/header.jpg?t=1795748061"
-  },
-  {
-    "appid": 9870,
-    "name": "App 9870",
-    "img": ""
-  },
-  {
-    "appid": 1282100,
-    "name": "REMNANT II®",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459"
-  },
-  {
-    "appid": 385730,
-    "name": "WWE 2K16",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/385730/header.jpg?t=1572397400"
-  },
-  {
-    "appid": 534380,
-    "name": "Dying Light 2 Stay Human: Reloaded Edition",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1797615303"
-  },
-  {
-    "appid": 203770,
-    "name": "Crusader Kings II",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203770/header.jpg?t=1740566844"
-  },
-  {
-    "appid": 3667390,
-    "name": "Black Hole Fishing",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3667390/6baafc7dbde469ed87f129e2a40443f93634a70c/header_alt_assets_1.jpg?t=1797643502"
-  },
-  {
-    "appid": 892970,
-    "name": "Valheim",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831"
-  },
-  {
-    "appid": 2130460,
-    "name": "FATAL FRAME / PROJECT ZERO: Mask of the Lunar Eclipse",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2130460/header.jpg?t=1776994726"
-  },
-  {
-    "appid": 1972440,
-    "name": "Shotgun King: The Final Checkmate",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/header.jpg?t=1796911930"
-  },
-  {
-    "appid": 2569760,
-    "name": "The Mound: Omen of Cthulhu",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569760/0a3d1867d5781f18cb4fd0b1151729605e892c6b/header.jpg?t=1793282534"
-  },
-  {
-    "appid": 3388410,
-    "name": "Monster Crown: Sin Eater",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3388410/2bc0421c8f04857c3fc003d8a2476fa9a46b871c/header.jpg?t=1793200950"
-  },
-  {
-    "appid": 269950,
-    "name": "X-Plane 11",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269950/header.jpg?t=1791020865"
-  },
-  {
-    "appid": 945360,
-    "name": "Among Us",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/d611f3f87743b5121532023b1d3ee2dd0e96e772/header.jpg?t=1793821899"
-  },
-  {
-    "appid": 244210,
-    "name": "Assetto Corsa",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg?t=1793288663"
-  },
-  {
-    "appid": 1190000,
-    "name": "Car Mechanic Simulator 2021",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190000/header.jpg?t=1797604480"
-  },
-  {
-    "appid": 354140,
-    "name": "Five Nights at Freddy's 3",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/354140/header.jpg?t=1579635991"
-  },
-  {
-    "appid": 1971870,
-    "name": "Mortal Kombat 1",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/header.jpg?t=1778795130"
-  },
-  {
-    "appid": 268910,
-    "name": "Cuphead",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852"
-  },
-  {
-    "appid": 2904040,
-    "name": "Cheap Car Repair",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904040/dbcdc51dbc0aa6ef105eb6fef5f1f7f63aa17fa1/header.jpg?t=1797244798"
-  },
-  {
-    "appid": 1551980,
-    "name": "Clive Barker's Hellraiser: Revival",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/d1e7111b93b6a8b3eb029908887648348c2c55e6/header.jpg?t=1796037896"
-  },
-  {
-    "appid": 629520,
-    "name": "Soundpad",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629520/ab89598a7a660ab510473c72e3cf64886c85421c/header.jpg?t=1788253332"
-  },
-  {
-    "appid": 3017860,
-    "name": "DOOM: The Dark Ages",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg?t=1793834110"
-  },
-  {
-    "appid": 953580,
-    "name": "Tourist Bus Simulator",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953580/a717bad7e056ba90189fe816ea42fba5cb694403/header.jpg?t=1794493407"
-  },
-  {
-    "appid": 1967630,
-    "name": "Survival: Fountain of Youth",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967630/1564515cd36cdbdb5ba831841554357230eff6dd/header_alt_assets_10.jpg?t=1797517598"
-  },
-  {
-    "appid": 368500,
-    "name": "Assassin's Creed® Syndicate",
-    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368500/header.jpg?t=1786632690"
+    "appid": 1080020,
+    "name": "Electrician Simulator",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1080020/header.jpg?t=1792503616"
   }
 ]
